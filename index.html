@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sovereign Galaxy | Real-Time Render</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body class="sovereign-theme">
+    <div id="galaxy-container"></div>
+    
+    <div class="hud-overlay">
+        <div class="telemetry-box card glass">
+            <h2>MILKY WAY CORE</h2>
+            <div class="stat"><span>COORDINATES:</span> <span class="val">Sgr A*</span></div>
+            <div class="stat"><span>STELLAR DENSITY:</span> <span class="val">MAX</span></div>
+            <div class="stat"><span>RENDER:</span> <span class="val">GPU_ACCELERATED</span></div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
